@@ -1,0 +1,42 @@
+/* src/index.css */
+
+/* Exercise 3: CSS Variables */
+:root {
+  --primary-color: #6200ee;
+  --success-color: #2ecc71;
+  --error-color: #e74c3c;
+}
+
+/* Global Reset for clean layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Exercise 1: The .btn Class */
+.btn {
+  background-color: #007bff;
+  /* Blue */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  /* Requirement: 4px */
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Styles for Ex 3: Using the Variable */
+.branded-header,
+.branded-footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
